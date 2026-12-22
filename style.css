@@ -13,3 +13,84 @@
     display: flex;
     gap: 0.5rem;
 }
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    background-color: #d1e7dd;
+    /* sfondo verde chiaro */
+    padding: 0.75rem 1rem;
+}
+
+.navbar-brand {
+    color: #146c43;
+    /* testo verde scuro leggibile */
+    text-decoration: none;
+    font-size: 2.5rem;
+}
+
+.search-form {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 0.5rem;
+}
+
+.nav-subtitle {
+    margin: 0.25rem 0 0 0;
+    /* compatta lo spazio sopra ed elimina quello sotto */
+    color: #146c43;
+    /* testo verde */
+    font-size: 1.5rem;
+
+}
+
+.btn-mago {
+    background-color: #a3cfbb;
+    /* verde medio chiaro */
+    color: #0f5132;
+    border: 2px solid #0f5132;
+    border-radius: 6px;
+    padding: 0.4rem 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #0f5132;
+    /* ombra solida decorativa */
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-mago:hover {
+    background-color: #146c43;
+    color: #ffffff;
+}
+
+.btn-mago:active {
+    transform: translate(2px, 2px);
+    /* effetto pulsante premuto */
+    box-shadow: 1px 1px 0px #0f5132;
+}
+
+.btn-giardino {
+    background-color: #a3cfbb;
+    /* verde medio chiaro */
+    color: #0f5132;
+    border: 2px solid #0f5132;
+    border-radius: 6px;
+    padding: 0.4rem 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #0f5132;
+    /* ombra solida decorativa */
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-giardino:hover {
+    background-color: #146c43;
+    color: #ffffff;
+}
+
+.btn-giardino:active {
+    transform: translate(2px, 2px);
+    /* effetto pulsante premuto */
+    box-shadow: 1px 1px 0px #0f5132;
+}
