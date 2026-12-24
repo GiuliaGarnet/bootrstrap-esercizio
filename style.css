@@ -94,3 +94,67 @@
     /* effetto pulsante premuto */
     box-shadow: 1px 1px 0px #0f5132;
 }
+
+.card {
+    border: 2px solid #a3cfbb;
+    border-radius: 10px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(20, 108, 67, 0.12);
+}
+
+.card-title {
+    color: #146c43;
+    font-weight: 700;
+}
+
+.section-title {
+    color: #146c43;
+    font-weight: 700;
+}
+
+.gallery-item {
+    border: 2px solid #a3cfbb;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-caption {
+    padding: 0.85rem 1rem;
+    color: #0f5132;
+    font-size: 0.95rem;
+}
+
+.site-footer {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-top: 2px solid #a3cfbb;
+}
+
+.footer-brand {
+    color: #146c43;
+    font-weight: 700;
+}
+
+.footer-link {
+    color: #146c43;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+    color: #0f5132;
+}
